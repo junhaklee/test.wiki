@@ -1,12 +1,10 @@
-  import numpy as np
-import skimage.data
-from pandas import Series, DataFrame
+import numpy as np
+import skimage.data from pandas import Series, DataFrame
 import pandas as pd
-import matplotlib.pyplot as plt
-from matplotlib.image import imread
-from sklearn.model_selection import train_test_split
-import os
-from skimage.transform import resize
+import matplotlib.pyplot as plt from matplotlib.image 
+import imread from sklearn.model_selection 
+import train_test_split
+import os from skimage.transform import resize
 import time as time
 
 
